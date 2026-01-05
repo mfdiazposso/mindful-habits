@@ -1,0 +1,18 @@
+# Configuración de Bun
+[install]
+# Caché más agresivo
+cache = "~/.bun/install/cache"
+
+# Lockfile binario (más rápido)
+lockfile = "bun.lockb"
+
+# Usa la caché al máximo
+exact = false
+
+[run]
+# Scripts más rápidos
+bun = true
+
+[test]
+# Tests con Bun (si decides usar bun test en el futuro)
+preload = ["./vitest.setup.ts"]
